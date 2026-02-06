@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemanth Kumar | Electronics and Communication Engineer</title>
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --secondary: #1e40af;
+      --accent: #0284c7;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --muted: #64748b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+      color: var(--primary);
+    }
+
+    .container {
+      max-width: 1150px;
+      margin: 40px auto;
+      background: var(--card);
+      border-radius: 18px;
+      box-shadow: 0 25px 55px rgba(0,0,0,0.12);
+      overflow: hidden;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, var(--secondary), var(--accent));
+      color: #fff;
+      padding: 45px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 25px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    header h2 {
+      font-size: 1.3rem;
+      font-weight: 400;
+      margin-top: 6px;
+      letter-spacing: 0.5px;
+    }
+
+    .contact p {
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 40px 45px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    section:last-child {
+      border-bottom: none;
+    }
+
+    section h3 {
+      font-size: 1.7rem;
+      color: var(--secondary);
+      margin-bottom: 22px;
+      position: relative;
+    }
+
+    section h3::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--secondary), var(--accent));
+      border-radius: 2px;
+    }
+
+    /* SUMMARY */
+    .summary {
+      font-size: 1.05rem;
+      line-height: 1.9;
+      color: #334155;
+      text-align: justify;
+    }
+
+    /* GRID & CARDS */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #f8fafc;
+      padding: 25px;
+      border-radius: 16px;
+      border-left: 6px solid var(--secondary);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .card h4 {
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+
+    .card span {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* LIST */
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin-bottom: 14px;
+      padding-left: 24px;
+      position: relative;
+      font-size: 1rem;
+    }
+
+    ul li::before {
+      content: "▸";
+      color: var(--secondary);
+      position: absolute;
+      left: 0;
+      font-size: 1.2rem;
+    }
+
+    /* SKILLS TAGS */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .skill {
+      padding: 9px 18px;
+      background: linear-gradient(135deg, var(--secondary), var(--accent));
+      color: #fff;
+      border-radius: 24px;
+      font-size: 0.9rem;
+      box-shadow: 0 8px 16px rgba(30,64,175,0.35);
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: #f8fafc;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header>
+    <div>
+      <h1>Hemanth Kumar</h1>
+      <h2>Electronics and Communication Engineer</h2>
+    </div>
+    <div class="contact">
+      <p>📧 marylali5416@gmail.com</p>
+      <p>📞 8309194509</p>
+      <p>📍 Peddevam, East Godavari</p>
+    </div>
+  </header>
+
+  <!-- SUMMARY -->
+  <section>
+    <h3>Professional Summary</h3>
+    <p class="summary">
+      Enthusiastic Electronics and Communication Engineering fresher with strong interest in IoT and VLSI design. Possess foundational knowledge in digital electronics, CMOS technology, VLSI design flow, and hardware description languages like Verilog. Hands-on experience with microcontrollers, sensors, and basic IoT system development, including real-time data acquisition and communication. Familiar with simulation and design tools, low-power design concepts, and embedded C programming. Highly motivated to contribute to innovative hardware and IoT-based solutions while continuously enhancing technical expertise.
+    </p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <h3>Education</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Bachelor of Technology – Electronics and Communication Engineer</h4>
+        <span>Sree Vahini Institute of Science and Technology</span><br />
+        <span>2022 – 2026 | CGPA: 7.03 / 10</span>
+      </div>
+      <div class="card">
+        <h4>Intermediate</h4>
+        <span>Sri Gowthami Junior College</span><br />
+        <span>2020 – 2022 | 81%</span>
+      </div>
+      <div class="card">
+        <h4>SSC</h4>
+        <span>St. Joseph (EM) High School</span><br />
+        <span>2019 – 2020 | 90%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section>
+    <h3>Certificates</h3>
+    <ul>
+      <li><strong>ExcelR:</strong> Short-Term Internship Certificate on Internet of Things (IoT)</li>
+      <li><strong>SkillDzire:</strong> Short-Term Internship Certificate on VLSI</li>
+      <li><strong>Bridge Course:</strong> Certificate on Electronic Components and Equipments</li>
+    </ul>
+  </section>
+
+  <!-- LANGUAGES -->
+  <section>
+    <h3>Languages</h3>
+    <ul>
+      <li>English</li>
+      <li>Telugu</li>
+    </ul>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section>
+    <h3>Achievements & Extracurricular Activities</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>JNTUK – Volleyball</h4>
+        <span>Represented university in inter-college volleyball tournament. Served as team captain, leading a 9-member squad.</span>
+      </div>
+      <div class="card">
+        <h4>Nehru Yuva Kendra – Volleyball</h4>
+        <span>Secured First Place in District Level Sports (Vijayawada).</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Hemanth Kumar | Professional One-Page Portfolio
+  </footer>
+
+</div>
+
+</body>
+</html>
